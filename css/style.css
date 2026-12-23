@@ -1,3 +1,33 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Black+Ops+One&display=swap');
+
 body{
     background-color: blue;
+}
+
+html, body{
+    margin: 0;
+    padding: 0;
+}
+
+header{
+    text-align: center;
+    background-color:rgb(19, 25, 26);
+    padding: 20px;
+}
+
+header img{
+    width: 400px;
+    height: 400px;
+    border: 30px solid rgb(0, 255, 157);
+    border-radius: 50%;
+}
+
+header h1{
+  font-family: "Black Ops One", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  color: rgb(0, 255, 157);
+  font-size: 80px;
+  margin: 10px 0 20px 0;
 }
