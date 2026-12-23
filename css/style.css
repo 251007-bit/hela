@@ -16,11 +16,16 @@ header{
     padding: 20px;
 }
 
-header img{
+header .pfp{
     width: 400px;
     height: 400px;
     border: 30px solid rgb(0, 255, 157);
     border-radius: 50%;
+    background-image: url("./../img/hela-pfp.webp");
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+    margin: 0 auto;
 }
 
 header h1{
